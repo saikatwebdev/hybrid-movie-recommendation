@@ -1,0 +1,35 @@
+
+MOVIE RECOMMENDATION SYSTEM
+============================
+
+Optimized Hybrid Weight
+Alpha = 0.2
+Content Weight = 0.2
+Collaborative Filtering Weight = 0.8
+
+Hybrid Score Range
+Approximately 0.00 - 0.245
+
+Hybrid Evaluation
+Users Evaluated = 599
+Hit Rate@10 = 67.45%
+Precision@10 = 15.06%
+Recall@10 = 9.31%
+F1@10 = 11.50%
+
+Rating Prediction Evaluation
+Global Mean Baseline:
+RMSE = 1.0488
+MAE = 0.8316
+
+User-Based CF:
+RMSE = 0.9819
+MAE = 0.7590
+RMSE Improvement = 6.38%
+MAE Improvement = 8.73%
+
+Item-Based CF:
+RMSE = 0.8777
+MAE = 0.6644
+RMSE Improvement = 16.31%
+MAE Improvement = 20.11%

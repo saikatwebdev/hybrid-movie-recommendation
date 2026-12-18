@@ -1,0 +1,5 @@
+Model,RMSE,MAE,Hit Rate@10,Precision@10,Recall@10,F1@10
+Global Mean Baseline,1.0488,0.8316,,,,
+User-Based CF,0.9819,0.759,,,,
+Item-Based CF,0.8777,0.6644,,,,
+Hybrid CF + Content,,,0.6745,0.1506,0.0931,0.115

@@ -1,0 +1,11 @@
+rank,movieId,title,genres,hybrid_score
+1,2858,American Beauty (1999),Drama|Romance,0.22017532587536362
+2,2997,Being John Malkovich (1999),Comedy|Drama|Fantasy,0.21757145063712224
+3,2797,Big (1988),Comedy|Drama|Fantasy|Romance,0.21549668998152982
+4,2144,Sixteen Candles (1984),Comedy|Romance,0.20739673653127214
+5,2369,Desperately Seeking Susan (1985),Comedy|Drama|Romance,0.20613222872227913
+6,2000,Lethal Weapon (1987),Action|Comedy|Crime|Drama,0.20555132559621547
+7,1641,"Full Monty, The (1997)",Comedy|Drama,0.19988792679307
+8,4890,Shallow Hal (2001),Comedy|Fantasy|Romance,0.19971672372422428
+9,1527,"Fifth Element, The (1997)",Action|Adventure|Comedy|Sci-Fi,0.19917888509570977
+10,3253,Wayne's World (1992),Comedy,0.19911876067276055

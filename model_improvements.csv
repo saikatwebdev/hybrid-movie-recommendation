@@ -1,0 +1,3 @@
+Model,RMSE Improvement (%),MAE Improvement (%)
+User-Based CF,6.38,8.73
+Item-Based CF,16.31,20.11
